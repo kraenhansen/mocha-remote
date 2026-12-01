@@ -34,7 +34,7 @@
     "debug": "^4.3.4",
     "fast-equals": "^6.1.1",
     "mocha-remote-common": "1.13.2",
-    "ws": "^8.21.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@rollup/plugin-alias": "^6.0.0",
