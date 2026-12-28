@@ -43,5 +43,8 @@
       "ts"
     ],
     "spec": "src/**/*.test.ts"
+  },
+  "peerDependencies": {
+    "mocha": "^11.0.0"
   }
 }
