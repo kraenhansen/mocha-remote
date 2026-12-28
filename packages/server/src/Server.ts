@@ -1,5 +1,5 @@
 import Mocha from "mocha";
-import WebSocket, { WebSocketServer, AddressInfo } from "ws";
+import WebSocket, { WebSocketServer, type AddressInfo } from "ws";
 import path from "path";
 import type http from "http";
 import flatted from "flatted";
@@ -8,7 +8,7 @@ import type { ClientMessage, CustomContext, ServerMessage, MochaConfig } from "m
 export type { CustomContext };
 
 import { createStatsCollector } from "./stats-collector";
-import { extend, Debugger } from "./debug";
+import { extend, type Debugger } from "./debug";
 
 import { FakeRunner } from "./FakeRunner";
 import { ServerEventEmitter } from "./ServerEventEmitter";

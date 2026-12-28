@@ -1,5 +1,5 @@
 import { EventEmitter } from "events";
-import TypedEmitter from "typed-emitter";
+import type TypedEmitter from "typed-emitter";
 import type WebSocket from "ws";
 import type http from "http";
 import type { Debugger } from "debug";

@@ -1,4 +1,6 @@
 import { expect } from "chai";
+import { readFileSync } from "fs";
+import { join } from "path";
 import { WebSocket } from "ws";
 import flatted from "flatted";
 
@@ -7,6 +9,11 @@ import { Server } from "./Server";
 const protocol = `mocha-remote-${Server.DEFAULT_CONFIG.id}`;
 
 describe("Mocha Remote Server", () => {
+  it("declares its runtime Mocha peer dependency", () => {
+    const manifest = JSON.parse(readFileSync(join(__dirname, "../package.json"), "utf8"));
+    expect(manifest.peerDependencies).to.have.property("mocha").that.is.a("string").and.is.not.empty;
+  });
+
   it("can initialize", () => {
     const server = new Server();
     expect(server).to.be.an("object");
